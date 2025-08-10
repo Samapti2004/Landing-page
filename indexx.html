@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kundu Luggage Gift Center</title>
+  <link rel="stylesheet" href="stylee1.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      Kundu Luggage Gift Center
+      <span class="location-icon" tabindex="0" aria-label="Show location info" role="button">📍
+        <span class="location-tooltip" role="tooltip">
+          Bankura, West Bengal, India
+        </span>
+      </span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home" id="home-link">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#monsoon">Monsoon</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Welcome to Kundu Luggage Gift Center</h1>
+      <p>One shop for everything — Toys, Bags, Plastics, Gifts, Steel & Aluminum items, and now Monsoon Essentials!</p>
+      <p><strong>Offline shopping available for Bankura customers!</strong></p>
+      <a href="#contact" class="cta-btn">Visit Us or Contact Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="kundu.jpg" alt="Kundu Luggage Gift Center" height="500px" />
+    </div>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Our Categories</h2>
+    <div class="product-grid">
+      <a href="toy.html" class="product-card">🧸 Toys</a>
+
+      <div class="product-card">🛍️ Bags</div>
+      <div class="product-card">🎁 Gifts</div>
+      <div class="product-card">🧴 Plastic Items</div>
+      <div class="product-card">🥄 Steel Utensils</div>
+      <div class="product-card">🍱 Aluminum Boxes</div>
+    </div>
+  </section>
+
+  <section id="monsoon" class="monsoon">
+    <h2>🌧️ Monsoon Specials</h2>
+    <div class="monsoon-grid">
+      <div class="item-card">🌂 Umbrellas – Kids & Adults</div>
+      <div class="item-card">🧥 Raincoats – Waterproof & Stylish</div>
+      <div class="item-card">🎒 Water-Resistant School Bags</div>
+    </div>
+    <p>Stock up for the rainy season — all items available at wholesale price!</p>
+  </section>
+
+  <section id="about" class="about">
+    <h2>🌟 About Us</h2>
+    <p><strong>Kundu Luggage Gift Center</strong> is your one-stop wholesale hub in <strong>Bankura</strong> for:</p>
+    <ul class="about-list">
+      <li>🧸 Toys that bring smiles</li>
+      <li>🛍️ Stylish & sturdy bags</li>
+      <li>🎁 Beautiful gifts for every occasion</li>
+      <li>🧴 Daily-use plastic containers</li>
+      <li>🥄 Durable steel & 🍱 aluminum kitchen items</li>
+    </ul>
+    <p>We now also offer 🌂 <strong>monsoon essentials</strong> — umbrellas, raincoats, and waterproof bags!</p>
+    <p>🛒 <strong>Offline shopping available in and around Bankura.</strong> Visit us today and discover more!</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="What are you looking for?"></textarea>
+      <button type="submit">Send Inquiry</button>
+    </form>
+  </section>
+
+  <section class="map">
+    <h2>Find Us on Google Maps</h2>
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.9453143523347!2d87.07096631539535!3d23.240186484847616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02749b0fcdfbf5%3A0xa6b5c875c86518e0!2sBankura%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1700000000000" 
+        width="100%" 
+        height="300" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Kundu Luggage Gift Center. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll to #home and animate hero image on clicking "Home"
+    document.getElementById('home-link').addEventListener('click', function(e) {
+      e.preventDefault();
+      const hero = document.getElementById('home');
+      hero.scrollIntoView({ behavior: 'smooth' });
+
+      const heroImage = document.querySelector('.hero-image img');
+      heroImage.style.transition = 'transform 0.5s ease';
+      heroImage.style.transform = 'translateX(20px)';
+
+      setTimeout(() => {
+        heroImage.style.transform = 'translateX(0)';
+      }, 700);
+    });
+  </script>
+
+</body>
+</html>
